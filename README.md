@@ -22,7 +22,7 @@ I bridge the gap between AI capability and real-world reliability. My work spans
 - **AI Agent Smart Campus Assistant** | [GitHub](https://github.com/csgrace/AI-agent-project) · Mar. – Jun. 2026  
   Core Developer. LangChain-based RAG assistant with full data pipeline (ingesting, chunking, embedding, indexing campus documents), citation-backed LLM generation, and a course planning module with credit conflict detection. Cut average response latency to under 3 seconds.
 
-- **ParroTAO Training Analysis Platform** | [parrotao.cn](https://parrotao.cn) · Nov. 2025 – Present  
+- **ParroTAO Training Analysis Platform** | [taosport.cn](https://taosport.cn) · Nov. 2025 – Present  
   Project Leader (Provincial Key Undergraduate Innovation Program). AI + wearable data analysis platform for athletes & coaches. Designed front-end architecture, team management, interactive visualization dashboards fusing training logs with physiological data, and AI-assisted analysis interfaces.
 
 - **NUS School of Computing — AIoT Summer Program** | [GitHub](https://github.com/csgrace/NUS-AIOT) · May – Jul. 2025  
@@ -57,11 +57,13 @@ I bridge the gap between AI capability and real-world reliability. My work spans
 - **First Place** — NUS School of Computing Summer Research Program · 2025
 - **3rd Prize** — Bay Area Youth Innovation & Entrepreneurship Competition (Robotics) · 2025
 - **National 3rd Prize** — National English Competition for College Students · 2026
-- **Outstanding Youth League Member**, SUSTech (consecutive 2024–2026)
-- **Outstanding Student**, SUSTech & Third Class Merit Student Scholarship (2024–2025)
-- **Shuli College Sports Star Scholarship** (2023–2025)
+- **Outstanding Youth League Member**, SUSTech ×2 (2024–2026)
+- **SUSTech Excellent Student Scholarship — First Prize** (2025–2026)
+- **SUSTech "Excellent Student" Honorary Title** ×2 (2024–2026)
+- **Shuli College Sports Star Scholarship** ×3 (2023–2026)
+- **Shuli College Academic Star Scholarship** (2025–2026)
 - **Shuli College Outstanding Sports Team Scholarship** (Table Tennis Team, 2024–2025)
-- Total **42 awards** across Moral Education (10), Academic (10), Sports (15), Social Practice (3), and Scholarship (4) categories
+- Total **29 awards** across Honors & Scholarships (7), Academic (9), and Sports (13) categories
 
 ### Sports Highlights
 - 🥇 **Gold Medal** — Women's Eight with Coxswain, Songshan Lake Water Sports Carnival · 2024
@@ -77,10 +79,12 @@ I bridge the gap between AI capability and real-world reliability. My work spans
 
 ### Volunteer
 - **273.86 total volunteer hours** over 8 years
-- Outstanding Young Docent, Shenzhen Museum (162.5 hours, 2018–2023)
-- Volunteer, 15th National Games of the People's Republic of China (2025)
-- Outstanding Volunteer, 2024 GLDC Ballroom Dancing Competition
-- Volunteer, 5th Cross-Strait Student Baseball League Finals (2024)
+- **Shenzhen Museum Docent** — introduced exhibitions to visitors (2018–2023, 162.5 volunteer hours)
+  - 2021 — Shenzhen Museum "Annual Best Service Star" award
+  - 2023 — "Outstanding Young Docent" title
+- Volunteer, 15th National Games of the People's Republic of China — event services (2025)
+- Volunteer, 5th Cross-Strait Student Baseball League Finals — reception & services, with Volunteer Service Certificate (2024)
+- Outstanding Volunteer, 2024 GLDC Ballroom Dancing Competition — event support (2024)
 
 ---
 
@@ -108,19 +112,24 @@ I bridge the gap between AI capability and real-world reliability. My work spans
 
 ## 🚀 GitHub Projects
 
+All 12 SUSTech course projects are consolidated in one repository — [sustech-cs-notes](https://github.com/csgrace/sustech-cs-notes) (lecture notes, labs, assignments & projects).
+
 | Project | Course | Tech | Demo / Repo |
 |---------|--------|------|-------------|
-| **2048 Game** | CS109 | Java, Swing, RL, Expectimax | [▶ Play](https://csgrace.github.io/2048-game/) · [Repo](https://github.com/csgrace/2048-game) |
-| **CS209A — Computer System Design A** | CS209A | Java, JavaFX, Spring Boot | [🌐 Demo](https://csgrace.github.io/CS209A/index.html) · [Repo](https://github.com/csgrace/CS209A) |
-| **Database Principles** | CS307 | Java, Vue.js, PostgreSQL | [🌐 Demo](https://csgrace.github.io/Database_principle/) · [Repo](https://github.com/csgrace/Database_principle) |
-| **CPU Design** | CS202 | RISC, Verilog, FPGA | [Repo](https://github.com/csgrace/CPU_design) |
-| **Digital Logic** | CS207 | FSM, Verilog, FPGA | [Repo](https://github.com/csgrace/Digital-Logic) |
-| **Computing Ethics** | CS340 | Python, TensorFlow, Fairlearn | [Repo](https://github.com/csgrace/CS340-Project) |
-| **Artificial Intelligence** | CS303 | Python, ML, MCTS | [Repo](https://github.com/csgrace/Artificial_Intelligence) |
-| **Computer Networks** | CS305 | P2P, RDT, UDP, Python | [Repo](https://github.com/csgrace/Computer_Networks) |
-| **Motion Detection via Comm. Signals** | EE205 | MATLAB, mmWave, DSP | [Repo](https://github.com/csgrace/Motion-detection-via-communication-signals) |
+| **2048 Game** | CS109 | Java, Game, Playable | [▶ Play](https://csgrace.github.io/sustech-cs-notes/CS109-Introduction%20to%20Computer%20Programming/) · [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS109-Introduction%20to%20Computer%20Programming) |
+| **CPU Design** | CS202 | RISC, Pipeline, Verilog, FPGA | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS202-Computer%20Organization) |
+| **Digital Logic** | CS207 | FSM, Verilog, EGO1, FPGA | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS207-Digital%20Logic) |
+| **CS209A — Computer System Design A** | CS209A | Java, JavaFX, Spring Boot | [🌐 Demo](https://csgrace.github.io/sustech-cs-notes/CS209A-Computer%20System%20Design%20and%20Applications%20A/docs/) · [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS209A-Computer%20System%20Design%20and%20Applications%20A) |
+| **Operating Systems** | CS302 | C, xv6, RISC-V, OS | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS302-Operating%20Systems) |
+| **Artificial Intelligence** | CS303 | Python, ML, AI | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS303-Artificial%20Intelligence) |
+| **Computer Networks** | CS305 | P2P, RDT, UDP, Python | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS305-Computer%20Networks) |
+| **Database Principles** | CS307 | Java, Vue.js, SQL | [🌐 Demo](https://csgrace.github.io/sustech-cs-notes/CS307-Database%20Principles/docs/) · [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS307-Database%20Principles) |
+| **Natural Language Processing** | CS310 | Python, PyTorch, LLM, RAG | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS310-Natural%20Language%20Processing) |
+| **Computer Security** | CS315 | Security, Exploit, Web, Kernel | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS315-Computer%20Security) |
+| **Computing Ethics** | CS340 | Python, TensorFlow, Fairlearn | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/CS340-Computer%20Ethics) |
+| **Motion Detection via Comm. Signals** | EE205 | MATLAB, mmWave, DSP | [Repo](https://github.com/csgrace/sustech-cs-notes/tree/main/EE205-Signals%20and%20Systems) |
 | **NUS-AIOT** | — | AIoT, Full-Stack, Chatbot | [Repo](https://github.com/csgrace/NUS-AIOT) |
-| **ParroTAO** | — | Vue.js, AI Analytics, Wearables | [Repo](https://github.com/ParroTao-Training-Hub/PTTS-Frontend) |
+| **ParroTAO** | — | Vue.js, AI Analytics, Wearables | [🌐 taosport.cn](https://taosport.cn) |
 | **NcatBot** (Open Source) | — | Python, OneBot11 | [Repo](https://github.com/csgrace/NcatBot) |
 
 ---
